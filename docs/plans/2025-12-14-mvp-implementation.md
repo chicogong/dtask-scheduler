@@ -22,7 +22,7 @@
 **Step 1: Initialize Go module**
 
 ```bash
-cd /Users/haorangong/Github/chicogong/dtask-scheduler/.worktrees/mvp-implementation
+cd /Users/haorangong/Github/voice/infra/dtask-scheduler/.worktrees/mvp-implementation
 go mod init github.com/chicogong/dtask-scheduler
 ```
 
